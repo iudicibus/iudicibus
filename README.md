@@ -1,15 +1,18 @@
-
 <div align="center">
 
 # Bruno de Iudicibus Guerra
 
 ### AI Engineer
 
-**Agentic Systems · Knowledge Graphs · Enterprise Intelligence**
+**Intelligent Systems · Knowledge Engineering · Decision Intelligence**
 
 </div>
 
-Desenvolvo sistemas de inteligência artificial com foco em arquiteturas agênticas, orquestração de agentes, conhecimento estruturado e integração com ambientes empresariais.
+I design and develop intelligent systems that integrate artificial intelligence, structured knowledge, data and reasoning to support complex analysis and decision-making.
+
+My engineering interests include financial crime investigation, defense and security, operational intelligence and enterprise-scale AI systems.
+
+I focus on architectures that connect information, uncover relationships, identify patterns and transform evidence into actionable intelligence.
 
 ---
 
@@ -17,7 +20,7 @@ Desenvolvo sistemas de inteligência artificial com foco em arquiteturas agênti
 
 <div align="center">
 
-### Agentic AI & Orchestration
+### AI Systems & Orchestration
 
 <a href="https://github.com/langchain-ai/langgraph">
 <picture>
@@ -37,7 +40,15 @@ Desenvolvo sistemas de inteligência artificial com foco em arquiteturas agênti
 
 <br/>
 
-<sub>Stateful Agents · Multi-Agent Systems · Workflow Orchestration</sub>
+<sub>Agentic Architectures · Multi-Agent Systems · Stateful Reasoning</sub>
+
+<br/><br/>
+
+<a href="https://www.python.org/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="38" alt="Python"/>
+</a>
+
+**Python**
 
 </div>
 
@@ -64,7 +75,8 @@ Desenvolvo sistemas de inteligência artificial com foco em arquiteturas agênti
 Azure OpenAI<br/>
 Foundry Agent Service<br/>
 Azure AI Search<br/>
-Content Understanding
+Content Understanding<br/>
+Azure Blob Storage
 
 <br/>
 
@@ -79,14 +91,15 @@ Content Understanding
 
 ### Palantir
 
-**Enterprise Intelligence**
+**Data & Decision Intelligence**
 
-Foundry<br/>
-Artificial Intelligence Platform<br/>
-Ontology<br/>
-Operational Intelligence
+Palantir Foundry<br/>
+Artificial Intelligence Platform (AIP)<br/>
+Palantir Ontology
 
-<sub>Especialização em andamento</sub>
+<br/>
+
+<sub>Currently exploring</sub>
 
 </td>
 </tr>
@@ -101,84 +114,83 @@ Operational Intelligence
 <div align="center">
 
 <a href="https://neo4j.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original-wordmark.svg" width="155" alt="Neo4j"/>
+<img src="https://cdn.simpleicons.org/neo4j/4581C3" height="65" alt="Neo4j"/>
 </a>
 
-<br/>
+### Neo4j
 
-**Knowledge Graphs · GraphRAG · Agentic RAG**
+**Knowledge Graphs · GraphRAG · Ontologies**
 
-<sub>Especialização em andamento</sub>
+<sub>Currently studying</sub>
 
 </div>
 
-Representação de entidades e relações, modelagem semântica e recuperação de conhecimento contextual para sistemas agênticos.
+Exploring graph-based intelligence, semantic modeling and relationship analysis to represent complex real-world systems and uncover connections across heterogeneous data sources.
+
+---
+
+## Application Domains
+
+| Domain | Engineering Interests |
+| :--- | :--- |
+| **Financial Intelligence** | Financial crime investigation, anti-money laundering and suspicious transaction analysis. |
+| **Defense & Security** | Situational awareness, information integration and decision-support systems. |
+| **Investigative Intelligence** | Entity resolution, relationship discovery and evidence-based investigation. |
+| **Operational Intelligence** | Monitoring complex operations, identifying risks and supporting informed decisions. |
+| **Enterprise Intelligence** | Connecting organizational data, knowledge and AI to support strategic and operational decisions. |
 
 ---
 
 ## Engineering Focus
 
-| Área | Direcionamento |
+| Discipline | Focus |
 | :--- | :--- |
-| **Agentic Architecture** | Arquiteturas orientadas a estados, agentes e fluxos de decisão. |
-| **Multi-Agent Systems** | Orquestração de agentes especializados e workflows complexos. |
-| **Knowledge Engineering** | Representação de conhecimento, grafos e ontologias. |
-| **Context Engineering** | Memória, recuperação de informação e construção de contexto. |
-| **Enterprise AI** | Integração de IA com dados, sistemas e operações empresariais. |
-| **AI Reliability** | Supervisão humana, avaliação, observabilidade e rastreabilidade. |
+| **AI Systems Engineering** | Architecture and integration of intelligent systems, models, data and infrastructure. |
+| **Knowledge Engineering** | Knowledge representation, semantic modeling, ontologies and graph databases. |
+| **Decision Intelligence** | Evidence-based reasoning, risk assessment and decision-support architectures. |
+| **Agentic AI** | Stateful agents, multi-agent coordination, reasoning and tool integration. |
+| **Context Engineering** | Memory, information retrieval, GraphRAG and contextual reasoning. |
+| **AI Reliability & Governance** | Evaluation, traceability, human oversight and responsible system operation. |
 
 ---
 
-## Supporting Technologies
+## Current Engineering Project
 
-<div align="center">
+### Rastro — Financial Crime Intelligence System
 
-<table>
-<tr>
-<td align="center" width="130">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python"/>
+An AI-powered investigation system under development to identify and analyze potentially suspicious financial networks.
 
-**Python**
-</td>
+The project explores the integration of graph analytics, knowledge representation and multi-agent reasoning to support financial crime investigations.
 
-<td align="center" width="130">
-<img src="https://cdn.simpleicons.org/pydantic" height="45" alt="Pydantic"/>
+- Transaction network analysis
+- Suspicious pattern detection
+- Entity and relationship investigation
+- Evidence-based reasoning
+- Human-in-the-loop decision support
+- Investigation traceability
 
-**Pydantic**
-</td>
+**Architecture:** LangGraph · Neo4j · Microsoft Azure
 
-<td align="center" width="130">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="45" alt="Pandas"/>
-
-**Pandas**
-</td>
-
-<td align="center" width="130">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="45" alt="Git"/>
-
-**Git**
-</td>
-</tr>
-</table>
-
-</div>
+<sub>In development</sub>
 
 ---
 
 ## Engineering Principles
 
-**Architecture** — Projetar sistemas com responsabilidades bem definidas, modularidade e controle de execução.
+**Architecture** — Design modular, maintainable and scalable intelligent systems.
 
-**Intelligence** — Integrar modelos de linguagem, agentes, ferramentas e conhecimento estruturado.
+**Knowledge** — Represent real-world entities, relationships and operations through structured models.
 
-**Reliability** — Priorizar consistência, persistência, validação e supervisão humana.
+**Intelligence** — Combine data, models, reasoning and domain knowledge to solve complex problems.
 
-**Operations** — Considerar infraestrutura, observabilidade, governança e evolução contínua.
+**Reliability** — Prioritize evaluation, consistency, explainability and traceability.
+
+**Human Oversight** — Preserve human accountability in high-impact decisions.
 
 ---
 
 <div align="center">
 
-<sub>Building intelligent systems through agents, knowledge and engineering.</sub>
+<sub>Engineering intelligent systems for complex real-world challenges.</sub>
 
 </div>

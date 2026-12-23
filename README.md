@@ -7,130 +7,178 @@
 
 **Agentic Systems · Knowledge Graphs · Enterprise Intelligence**
 
-<img src="https://img.shields.io/badge/AI_ENGINEERING-D97757?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AGENTIC_AI-30302E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/GRAPH_INTELLIGENCE-62625D?style=for-the-badge" />
-
 </div>
 
----
-
-Desenvolvo sistemas de inteligência artificial que integram agentes, modelos de linguagem e conhecimento estruturado para resolver problemas complexos.
-
-Meu foco está na arquitetura de sistemas agênticos, orquestração de workflows, representação de conhecimento e integração de inteligência artificial com ambientes empresariais.
-
-## Areas of Focus
-
-| Área | Especialização |
-| :--- | :--- |
-| **Agentic AI** | Arquitetura de agentes inteligentes com ferramentas, memória e capacidade de decisão. |
-| **Multi-Agent Systems** | Orquestração e coordenação de agentes especializados. |
-| **Knowledge Graphs** | Representação de entidades, relações e conhecimento estruturado. |
-| **Agentic RAG & GraphRAG** | Recuperação contextual de conhecimento integrada a sistemas agênticos. |
-| **Enterprise Intelligence** | Integração de IA com dados, operações e decisões empresariais. |
-| **AI Infrastructure** | Implantação, avaliação, observabilidade e operação de sistemas de IA. |
+Desenvolvo sistemas de inteligência artificial com foco em arquiteturas agênticas, orquestração de agentes, conhecimento estruturado e integração com ambientes empresariais.
 
 ---
 
-## Technology Stack
+## Core Technologies
 
 <div align="center">
 
 ### Agentic AI & Orchestration
 
-<img src="https://cdn.simpleicons.org/langgraph/D97757" height="55" alt="LangGraph" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/langchain/8B9D83" height="55" alt="LangChain" />
-
-**LangGraph · LangChain**
-
-<br/>
-
-### Cloud & AI Infrastructure
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="55" alt="Microsoft Azure" />
-
-**Microsoft Azure**
-
-<img src="https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square" />
-<img src="https://img.shields.io/badge/Foundry_Agent_Service-0078D4?style=flat-square" />
-<img src="https://img.shields.io/badge/Content_Understanding-0078D4?style=flat-square" />
+<a href="https://github.com/langchain-ai/langgraph">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langchain-ai/langgraph/main/.github/images/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/langchain-ai/langgraph/main/.github/images/logo-light.svg" width="230" alt="LangGraph">
+</picture>
+</a>
 
 <br/>
 
-### Programming & Data
+<a href="https://github.com/langchain-ai/langchain">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/langchain-ai/langchain/master/.github/images/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/langchain-ai/langchain/master/.github/images/logo-light.svg" width="160" alt="LangChain">
+</picture>
+</a>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="50" alt="Python" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/pydantic/E92063" height="50" alt="Pydantic" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="50" alt="Pandas" />
+<br/>
 
-**Python · Pydantic · Pandas**
+<sub>Stateful Agents · Multi-Agent Systems · Workflow Orchestration</sub>
 
 </div>
 
 ---
 
-## Current Specialization
+## Platforms & Infrastructure
 
 <div align="center">
 
-### Knowledge & Graph Intelligence
-
-<img src="https://cdn.simpleicons.org/neo4j/4581C3" height="60" alt="Neo4j" />
-
-**Neo4j**
-
-<img src="https://img.shields.io/badge/Knowledge_Graphs-30302E?style=flat-square" />
-<img src="https://img.shields.io/badge/GraphRAG-30302E?style=flat-square" />
-<img src="https://img.shields.io/badge/Agentic_RAG-30302E?style=flat-square" />
+<table>
+<tr>
+<td align="center" width="340">
 
 <br/>
 
-### Enterprise Intelligence
+<a href="https://azure.microsoft.com/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="65" alt="Microsoft Azure"/>
+</a>
 
-<img src="https://cdn.simpleicons.org/palantir/808080" height="60" alt="Palantir" />
+### Microsoft
 
-**Palantir**
+**Azure · Microsoft Foundry**
 
-<img src="https://img.shields.io/badge/Foundry-30302E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AIP-30302E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Ontology-30302E?style=for-the-badge" />
+Azure OpenAI<br/>
+Foundry Agent Service<br/>
+Azure AI Search<br/>
+Content Understanding
+
+<br/>
+
+</td>
+<td align="center" width="340">
+
+<br/>
+
+<a href="https://www.palantir.com/">
+<img src="https://cdn.simpleicons.org/palantir/909090" height="65" alt="Palantir"/>
+</a>
+
+### Palantir
+
+**Enterprise Intelligence**
+
+Foundry<br/>
+Artificial Intelligence Platform<br/>
+Ontology<br/>
+Operational Intelligence
+
+<sub>Especialização em andamento</sub>
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-## Engineering Approach
+## Knowledge & Graph Intelligence
 
-### 01 — System Architecture
+<div align="center">
 
-Definição de arquiteturas orientadas a estados, workflows, agentes especializados e fluxos de decisão.
+<a href="https://neo4j.com/">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original-wordmark.svg" width="155" alt="Neo4j"/>
+</a>
 
-### 02 — Agent Orchestration
+<br/>
 
-Construção de sistemas agênticos com execução condicional, paralelismo, subgrafos, ferramentas e comunicação entre agentes.
+**Knowledge Graphs · GraphRAG · Agentic RAG**
 
-### 03 — Knowledge & Context
+<sub>Especialização em andamento</sub>
 
-Integração de fontes de dados, memória, recuperação de informação e representação estruturada de conhecimento.
+</div>
 
-### 04 — Reliability & Governance
+Representação de entidades e relações, modelagem semântica e recuperação de conhecimento contextual para sistemas agênticos.
 
-Desenvolvimento de sistemas com supervisão humana, persistência de estado, validação de respostas e rastreabilidade das decisões.
+---
 
-### 05 — Deployment & Observability
+## Engineering Focus
 
-Integração com infraestrutura em nuvem, avaliação de desempenho, monitoramento e evolução contínua dos sistemas.
+| Área | Direcionamento |
+| :--- | :--- |
+| **Agentic Architecture** | Arquiteturas orientadas a estados, agentes e fluxos de decisão. |
+| **Multi-Agent Systems** | Orquestração de agentes especializados e workflows complexos. |
+| **Knowledge Engineering** | Representação de conhecimento, grafos e ontologias. |
+| **Context Engineering** | Memória, recuperação de informação e construção de contexto. |
+| **Enterprise AI** | Integração de IA com dados, sistemas e operações empresariais. |
+| **AI Reliability** | Supervisão humana, avaliação, observabilidade e rastreabilidade. |
+
+---
+
+## Supporting Technologies
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="130">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python"/>
+
+**Python**
+</td>
+
+<td align="center" width="130">
+<img src="https://cdn.simpleicons.org/pydantic" height="45" alt="Pydantic"/>
+
+**Pydantic**
+</td>
+
+<td align="center" width="130">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="45" alt="Pandas"/>
+
+**Pandas**
+</td>
+
+<td align="center" width="130">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="45" alt="Git"/>
+
+**Git**
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## Engineering Principles
+
+**Architecture** — Projetar sistemas com responsabilidades bem definidas, modularidade e controle de execução.
+
+**Intelligence** — Integrar modelos de linguagem, agentes, ferramentas e conhecimento estruturado.
+
+**Reliability** — Priorizar consistência, persistência, validação e supervisão humana.
+
+**Operations** — Considerar infraestrutura, observabilidade, governança e evolução contínua.
 
 ---
 
 <div align="center">
 
-<sub>AI Engineering · Agentic Systems · Enterprise Intelligence</sub>
+<sub>Building intelligent systems through agents, knowledge and engineering.</sub>
 
 </div>

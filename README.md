@@ -1,106 +1,136 @@
+
 <div align="center">
 
-# 👨🏻‍💻 Bruno de Iudicibus Guerra
+# Bruno de Iudicibus Guerra
 
-**`Engenheiro de IA`**
+### AI Engineer
 
-### Sistemas Multiagentes · Machine Learning · Deep Learning
+**Agentic Systems · Knowledge Graphs · Enterprise Intelligence**
 
-<img src="https://img.shields.io/badge/AI_ENGINEERING-2563EB?style=for-the-badge" alt="AI Engineering" />
-<img src="https://img.shields.io/badge/INTELLIGENT_AGENTS-7C3AED?style=for-the-badge" alt="Intelligent Agents" />
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-0891B2?style=for-the-badge" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/AI_ENGINEERING-D97757?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AGENTIC_AI-30302E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GRAPH_INTELLIGENCE-62625D?style=for-the-badge" />
 
 </div>
 
-<br>
-
-Desenvolvo sistemas de inteligência artificial que combinam modelos de linguagem, agentes e aprendizado de máquina para resolver problemas reais.
-
-Meu trabalho envolve a construção de aplicações completas: da definição do problema e preparação dos dados à implementação, avaliação e evolução do sistema.
-
 ---
 
-## 🧠 Áreas de atuação
+Desenvolvo sistemas de inteligência artificial que integram agentes, modelos de linguagem e conhecimento estruturado para resolver problemas complexos.
 
-| Área | O que desenvolvo |
+Meu foco está na arquitetura de sistemas agênticos, orquestração de workflows, representação de conhecimento e integração de inteligência artificial com ambientes empresariais.
+
+## Areas of Focus
+
+| Área | Especialização |
 | :--- | :--- |
-| 🤖 **Agentes de IA** | Agentes com ferramentas, memória e acesso a dados. |
-| 🔗 **Sistemas multiagentes** | Arquitetura e coordenação de agentes especializados para executar tarefas complexas. |
-| 📊 **Machine Learning e Deep Learning** | Desenvolvimento, treinamento e avaliação de modelos. |
-| ⚡ **Automações inteligentes** | Integração de IA com processos, APIs e sistemas. |
-| 🛠️ **Engenharia de IA** | Desenvolvimento e operação de aplicações com modelos de linguagem. |
+| **Agentic AI** | Arquitetura de agentes inteligentes com ferramentas, memória e capacidade de decisão. |
+| **Multi-Agent Systems** | Orquestração e coordenação de agentes especializados. |
+| **Knowledge Graphs** | Representação de entidades, relações e conhecimento estruturado. |
+| **Agentic RAG & GraphRAG** | Recuperação contextual de conhecimento integrada a sistemas agênticos. |
+| **Enterprise Intelligence** | Integração de IA com dados, operações e decisões empresariais. |
+| **AI Infrastructure** | Implantação, avaliação, observabilidade e operação de sistemas de IA. |
 
 ---
 
-## 💻 Tecnologias
+## Technology Stack
 
 <div align="center">
 
-### 🐍 Linguagem
+### Agentic AI & Orchestration
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="https://cdn.simpleicons.org/langgraph/D97757" height="55" alt="LangGraph" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/langchain/8B9D83" height="55" alt="LangChain" />
 
-**Python**
+**LangGraph · LangChain**
 
-### 🤖 Agentes de IA
+<br/>
 
-<table>
-<tr>
-<td align="center" width="160">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://agno-public.s3.us-east-1.amazonaws.com/assets/logo-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://agno-public.s3.us-east-1.amazonaws.com/assets/logo-light.svg">
-<img src="https://agno-public.s3.us-east-1.amazonaws.com/assets/logo-light.svg" width="100" height="48" alt="Agno" />
-</picture>
-<br><br>
-<strong>Agno</strong>
-</td>
-<td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="48" height="48" alt="Azure — Microsoft Foundry Agent Service" />
-<br><br>
-<strong>Microsoft Foundry<br>Agent Service</strong>
-</td>
-</tr>
-</table>
+### Cloud & AI Infrastructure
 
-### 📊 Preparação de Dados para IA
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="55" alt="Microsoft Azure" />
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" title="Pandas" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" title="NumPy" />
+**Microsoft Azure**
 
-**Pandas · NumPy**
+<img src="https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge" />
 
-### 🧠 Machine Learning e Deep Learning
+<img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square" />
+<img src="https://img.shields.io/badge/Foundry_Agent_Service-0078D4?style=flat-square" />
+<img src="https://img.shields.io/badge/Content_Understanding-0078D4?style=flat-square" />
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="55" height="48" alt="Scikit-learn" title="Scikit-learn" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow" />
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" title="Keras" />
+<br/>
 
-**Scikit-learn · TensorFlow · Keras**
+### Programming & Data
 
-### ☁️ Cloud e IA Generativa
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="50" alt="Python" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/pydantic/E92063" height="50" alt="Pydantic" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="50" alt="Pandas" />
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="48" height="48" alt="Microsoft Azure" title="Microsoft Azure" />
-
-**Microsoft Azure · Microsoft Foundry · Azure OpenAI**
+**Python · Pydantic · Pandas**
 
 </div>
 
 ---
 
-## ⚙️ Como desenvolvo
+## Current Specialization
 
-### 🎯 Entender e definir
+<div align="center">
 
-Começo entendendo o problema, o contexto de uso e o resultado esperado. A partir disso, defino a arquitetura, seleciono os dados e escolho os modelos e ferramentas adequados.
+### Knowledge & Graph Intelligence
 
-### 🧪 Construir e avaliar
+<img src="https://cdn.simpleicons.org/neo4j/4581C3" height="60" alt="Neo4j" />
 
-Construo e avalio a solução em etapas, usando testes e métricas para orientar as decisões. Em sistemas com agentes, considero a qualidade das respostas, o uso das ferramentas e a execução das tarefas. Em modelos de aprendizado de máquina, avalio o desempenho e a capacidade de generalização.
+**Neo4j**
 
-### 🚀 Operar e evoluir
+<img src="https://img.shields.io/badge/Knowledge_Graphs-30302E?style=flat-square" />
+<img src="https://img.shields.io/badge/GraphRAG-30302E?style=flat-square" />
+<img src="https://img.shields.io/badge/Agentic_RAG-30302E?style=flat-square" />
 
-Trato confiabilidade, custo, tempo de resposta e manutenção como parte do desenvolvimento, acompanhando o sistema em uso para identificar falhas e orientar melhorias.
+<br/>
+
+### Enterprise Intelligence
+
+<img src="https://cdn.simpleicons.org/palantir/808080" height="60" alt="Palantir" />
+
+**Palantir**
+
+<img src="https://img.shields.io/badge/Foundry-30302E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AIP-30302E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Ontology-30302E?style=for-the-badge" />
+
+</div>
+
+---
+
+## Engineering Approach
+
+### 01 — System Architecture
+
+Definição de arquiteturas orientadas a estados, workflows, agentes especializados e fluxos de decisão.
+
+### 02 — Agent Orchestration
+
+Construção de sistemas agênticos com execução condicional, paralelismo, subgrafos, ferramentas e comunicação entre agentes.
+
+### 03 — Knowledge & Context
+
+Integração de fontes de dados, memória, recuperação de informação e representação estruturada de conhecimento.
+
+### 04 — Reliability & Governance
+
+Desenvolvimento de sistemas com supervisão humana, persistência de estado, validação de respostas e rastreabilidade das decisões.
+
+### 05 — Deployment & Observability
+
+Integração com infraestrutura em nuvem, avaliação de desempenho, monitoramento e evolução contínua dos sistemas.
+
+---
+
+<div align="center">
+
+<sub>AI Engineering · Agentic Systems · Enterprise Intelligence</sub>
+
+</div>

@@ -4,15 +4,15 @@
 
 ### AI Engineer
 
-**Intelligent Systems · Knowledge Engineering · Decision Intelligence**
+**Intelligent Systems · Autonomous Systems · Decision Intelligence**
 
 </div>
 
-I design and develop intelligent systems that integrate artificial intelligence, structured knowledge, data and reasoning to support complex analysis and decision-making.
+I design and develop AI systems that interpret information, reason, make decisions, execute actions and adapt to complex environments.
 
-My engineering interests include financial crime investigation, defense and security, operational intelligence and enterprise-scale AI systems.
+My engineering scope ranges from intelligent business process automation and end-to-end enterprise integration to advanced intelligence systems for complex, high-stakes environments.
 
-I focus on architectures that connect information, uncover relationships, identify patterns and transform evidence into actionable intelligence.
+I focus on building scalable, autonomous and adaptive architectures that integrate data, knowledge, AI models and execution capabilities, with mechanisms for continuous evaluation and improvement.
 
 ---
 
@@ -99,8 +99,6 @@ Palantir Ontology
 
 <br/>
 
-<sub>Currently exploring</sub>
-
 </td>
 </tr>
 </table>
@@ -121,23 +119,24 @@ Palantir Ontology
 
 **Knowledge Graphs · GraphRAG · Ontologies**
 
-<sub>Currently studying</sub>
-
 </div>
 
-Exploring graph-based intelligence, semantic modeling and relationship analysis to represent complex real-world systems and uncover connections across heterogeneous data sources.
+Graph-based intelligence, semantic modeling and relationship analysis to represent complex real-world systems, connect distributed knowledge and uncover hidden relationships across heterogeneous data sources.
 
 ---
 
 ## Application Domains
 
-| Domain | Engineering Interests |
+| Domain | Applications |
 | :--- | :--- |
+| **Enterprise AI** | End-to-end business automation, intelligent operations and enterprise-wide AI integration. |
+| **Autonomous Systems** | Goal-driven systems capable of planning, reasoning, executing actions and adapting to changing environments. |
+| **Adaptive Intelligence** | Systems designed to improve through feedback, evaluation, accumulated knowledge and controlled adaptation. |
+| **Defense & Security** | Situational awareness, information integration, risk assessment and decision-support systems. |
 | **Financial Intelligence** | Financial crime investigation, anti-money laundering and suspicious transaction analysis. |
-| **Defense & Security** | Situational awareness, information integration and decision-support systems. |
 | **Investigative Intelligence** | Entity resolution, relationship discovery and evidence-based investigation. |
-| **Operational Intelligence** | Monitoring complex operations, identifying risks and supporting informed decisions. |
-| **Enterprise Intelligence** | Connecting organizational data, knowledge and AI to support strategic and operational decisions. |
+| **Operational Intelligence** | Real-time monitoring, anomaly detection, resource optimization and operational decision-making. |
+| **Strategic Intelligence** | Scenario analysis, intelligence synthesis and strategic decision support. |
 
 ---
 
@@ -145,45 +144,30 @@ Exploring graph-based intelligence, semantic modeling and relationship analysis 
 
 | Discipline | Focus |
 | :--- | :--- |
-| **AI Systems Engineering** | Architecture and integration of intelligent systems, models, data and infrastructure. |
+| **AI Systems Engineering** | Architecture and integration of intelligent systems, AI models, data and infrastructure. |
+| **Autonomous AI** | Goal-oriented reasoning, planning, execution and adaptive behavior. |
+| **Agentic AI** | Stateful agents, multi-agent coordination, subgraphs and tool integration. |
 | **Knowledge Engineering** | Knowledge representation, semantic modeling, ontologies and graph databases. |
-| **Decision Intelligence** | Evidence-based reasoning, risk assessment and decision-support architectures. |
-| **Agentic AI** | Stateful agents, multi-agent coordination, reasoning and tool integration. |
+| **Decision Intelligence** | Evidence-based reasoning, risk assessment and decision architectures. |
 | **Context Engineering** | Memory, information retrieval, GraphRAG and contextual reasoning. |
-| **AI Reliability & Governance** | Evaluation, traceability, human oversight and responsible system operation. |
-
----
-
-## Current Engineering Project
-
-### Rastro — Financial Crime Intelligence System
-
-An AI-powered investigation system under development to identify and analyze potentially suspicious financial networks.
-
-The project explores the integration of graph analytics, knowledge representation and multi-agent reasoning to support financial crime investigations.
-
-- Transaction network analysis
-- Suspicious pattern detection
-- Entity and relationship investigation
-- Evidence-based reasoning
-- Human-in-the-loop decision support
-- Investigation traceability
-
-**Architecture:** LangGraph · Neo4j · Microsoft Azure
-
-<sub>In development</sub>
+| **Continuous Improvement** | Feedback loops, performance evaluation and controlled system evolution. |
+| **AI Reliability & Governance** | Evaluation, observability, traceability, human oversight and responsible system operation. |
 
 ---
 
 ## Engineering Principles
 
-**Architecture** — Design modular, maintainable and scalable intelligent systems.
+**Architecture** — Design modular, scalable and maintainable intelligent systems.
+
+**Autonomy** — Build systems capable of planning, reasoning and executing actions within defined boundaries.
+
+**Adaptability** — Enable systems to respond to changing environments and improve through structured feedback.
 
 **Knowledge** — Represent real-world entities, relationships and operations through structured models.
 
 **Intelligence** — Combine data, models, reasoning and domain knowledge to solve complex problems.
 
-**Reliability** — Prioritize evaluation, consistency, explainability and traceability.
+**Reliability** — Prioritize consistency, evaluation, explainability and traceability.
 
 **Human Oversight** — Preserve human accountability in high-impact decisions.
 
@@ -191,6 +175,6 @@ The project explores the integration of graph analytics, knowledge representatio
 
 <div align="center">
 
-<sub>Engineering intelligent systems for complex real-world challenges.</sub>
+<sub>Engineering intelligent systems for a complex and evolving world.</sub>
 
 </div>
